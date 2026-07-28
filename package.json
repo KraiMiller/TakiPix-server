@@ -5,6 +5,7 @@
   "main": "server.js",
 
   "scripts": {
+    "build": "npx prisma generate",
     "start": "node server.js"
   },
 
